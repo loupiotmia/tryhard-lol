@@ -11,12 +11,21 @@ Application Windows pour progresser en jungle sur League of Legends : récupéra
 
 ## Installation
 
+1. Télécharge le fichier `.zip` de la [dernière version](https://github.com/loupiotmia/tryhard-lol/releases/latest) (rubrique **Assets**).
+2. Décompresse-le où tu veux, puis lance `tryhard.exe`.
+3. Suis l'assistant : Riot ID, serveur, clé API, champions, axes de travail, planning, vidéos. Les exemples sont modifiables, et tout se change ensuite dans l'application.
+
+Windows peut afficher « éditeur inconnu » : l'application n'est pas signée. Clique sur **Informations complémentaires**, puis **Exécuter quand même**, seulement si le fichier vient de cette page.
+
+Pour mettre à jour, remplace le dossier par celui de la nouvelle version : tes données sont ailleurs et restent en place.
+
+### Depuis le code source
+
 1. Télécharge le projet (bouton vert **Code**, puis **Download ZIP**) et décompresse-le.
 2. Installe [Node.js](https://nodejs.org) (version LTS, 22 ou plus récente).
 3. Double-clique sur `1 - Premier lancement.bat`. L'installation prend quelques minutes, puis l'application s'ouvre.
-4. Suis l'assistant : Riot ID, serveur, clé API, champions, axes de travail, planning, vidéos. Les exemples sont modifiables, et tout se change ensuite dans l'application.
 
-Les fois suivantes, utilise `2 - Lancer tryhard.bat`.
+Les fois suivantes, utilise `2 - Lancer tryhard.bat`. Pour fabriquer toi-même la version Windows : `npm run release`.
 
 ## Obtenir ta clé API Riot
 
@@ -48,7 +57,7 @@ Elles sont dans `%APPDATA%\tryhard-public` : base, clé chiffrée, sauvegardes, 
 
 ## Licence
 
-[MIT](LICENSE) : fais-en ce que tu veux. L'application est fournie telle quelle, sans garantie ni support.
+[MIT](LICENSE) : fais-en ce que tu veux. L'application est fournie telle quelle, sans garantie ni support. La version Windows contient aussi des composants tiers, dont FFmpeg (GPL v3) : leurs licences sont dans son dossier `licences`.
 
 ---
 
