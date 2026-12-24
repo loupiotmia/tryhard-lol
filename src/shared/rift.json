@@ -1,0 +1,27 @@
+{
+  "_doc": "Repères fixes de la Faille de l'invocateur, coordonnées Riot (origine en bas à gauche, 0 à ~14 900). Relevés à la main, à quelques centaines d'unités près.",
+  "size": 14900,
+  "fountains": { "100": [400, 420], "200": [14340, 14390] },
+  "structures": [
+    [100, "tour", "top", 981, 10441], [100, "tour", "top", 1512, 6699], [100, "tour", "top", 1169, 4287],
+    [100, "tour", "mid", 5846, 6396], [100, "tour", "mid", 5048, 4812], [100, "tour", "mid", 3651, 3696],
+    [100, "tour", "bot", 10504, 1029], [100, "tour", "bot", 6919, 1483], [100, "tour", "bot", 4281, 1253],
+    [100, "tour", "nexus", 1748, 2270], [100, "tour", "nexus", 2177, 1807],
+    [100, "inhib", "top", 1171, 3571], [100, "inhib", "mid", 3203, 3208], [100, "inhib", "bot", 3452, 1236],
+    [100, "nexus", "nexus", 1551, 1659],
+    [200, "tour", "top", 4318, 13875], [200, "tour", "top", 7943, 13411], [200, "tour", "top", 10481, 13650],
+    [200, "tour", "mid", 8955, 8510], [200, "tour", "mid", 9767, 10113], [200, "tour", "mid", 11134, 11207],
+    [200, "tour", "bot", 13866, 4505], [200, "tour", "bot", 13327, 8226], [200, "tour", "bot", 13624, 10572],
+    [200, "tour", "nexus", 12611, 13084], [200, "tour", "nexus", 13052, 12612],
+    [200, "inhib", "top", 11261, 13676], [200, "inhib", "mid", 11598, 11667], [200, "inhib", "bot", 13604, 11316],
+    [200, "nexus", "nexus", 13183, 12822]
+  ],
+  "camps": [
+    [100, "bleu", 3821, 8101], [100, "gromp", 2288, 8448], [100, "loups", 3783, 6495],
+    [100, "corbins", 7061, 5325], [100, "rouge", 7762, 4011], [100, "krugs", 8394, 2641],
+    [200, "bleu", 11031, 6990], [200, "gromp", 12703, 6443], [200, "loups", 11008, 8387],
+    [200, "corbins", 7852, 9433], [200, "rouge", 7101, 10855], [200, "krugs", 6317, 12146],
+    [0, "carapateur haut", 4400, 9600], [0, "carapateur bas", 10500, 5170]
+  ],
+  "pits": [["dragon", "Dragon", 9866, 4414], ["baron", "Nashor · Héraut · larves", 5007, 10471]]
+}
