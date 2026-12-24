@@ -1,5 +1,12 @@
 # tryhard.app
 
+> [!CAUTION]
+> # ⚠️ FAITES-EN CE QUE VOUS VOULEZ, CE N'EST PAS MON PROBLÈME ⚠️
+>
+> **Ça plante ? Ça supprime vos vidéos ? Riot refuse votre clé ? Pas mon problème.**
+>
+> Pas de support, pas de garantie, pas de mises à jour promises. Vous téléchargez, vous vous débrouillez.
+
 Application Windows pour progresser en jungle sur League of Legends : récupération et analyse des parties, carnet d'erreurs, cartes, lecteur vidéo synchronisé, planning et CV joueur. Toutes les données restent sur ton PC.
 
 ## Installation
